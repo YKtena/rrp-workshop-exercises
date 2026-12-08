@@ -1,0 +1,15 @@
+name: alsf-rrp
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - _openmp_mutex=4.5=20_gnu
+  - fastp=0.22.0=h2e03b76_0
+  - libgcc=16.2.0=ha9f2e26_7
+  - libgcc-ng=16.2.0=h69a702a_7
+  - libgomp=16.2.0=he0feb66_7
+  - libstdcxx=16.2.0=h934c35e_7
+  - libstdcxx-ng=16.2.0=hdf11a46_7
+  - libzlib=1.2.13=h4ab18f5_6
+  - zlib=1.2.13=h4ab18f5_6
+prefix: /home/yioulikt/miniforge3/envs/alsf-rrp
